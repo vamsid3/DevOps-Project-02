@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Project 02 - Scalable VPC Architecture</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DevOps Project 02</h1>
+            <h2>Scalable VPC Architecture on AWS</h2>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h3>Welcome to the DevOps Project Demo</h3>
+                <p>This application is running on a highly available, auto-scaling infrastructure deployed using Terraform Infrastructure as Code.</p>
+            </section>
+
+            <section class="info-grid">
+                <div class="info-card">
+                    <h3>🏗️ Architecture</h3>
+                    <ul>
+                        <li>Two isolated VPCs for secure communication</li>
+                        <li>Transit Gateway for inter-VPC connectivity</li>
+                        <li>Application Load Balancer for traffic distribution</li>
+                        <li>Auto Scaling Group across multiple Availability Zones</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>🔒 Security Features</h3>
+                    <ul>
+                        <li>Security groups with least-privilege access</li>
+                        <li>Bastion host for secure SSH access</li>
+                        <li>AWS Session Manager integration</li>
+                        <li>VPC Flow Logs for network monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>📊 Monitoring & Logging</h3>
+                    <ul>
+                        <li>CloudWatch Logs for centralized logging</li>
+                        <li>CloudWatch Alarms for auto-scaling</li>
+                        <li>Custom metrics from EC2 instances</li>
+                        <li>Application Load Balancer access logs</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>🚀 Automation</h3>
+                    <ul>
+                        <li>Infrastructure as Code using Terraform</li>
+                        <li>Golden AMI for consistent deployments</li>
+                        <li>Automated deployment scripts</li>
+                        <li>One-command deployment process</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="tech-stack">
+                <h3>Technology Stack</h3>
+                <div class="tech-list">
+                    <span class="tech-badge">AWS VPC</span>
+                    <span class="tech-badge">EC2</span>
+                    <span class="tech-badge">Auto Scaling</span>
+                    <span class="tech-badge">ALB</span>
+                    <span class="tech-badge">Terraform</span>
+                    <span class="tech-badge">CloudWatch</span>
+                    <span class="tech-badge">Transit Gateway</span>
+                    <span class="tech-badge">IAM</span>
+                    <span class="tech-badge">S3</span>
+                    <span class="tech-badge">Bash Scripting</span>
+                </div>
+            </section>
+
+            <section class="deployment-info">
+                <h3>Deployment Information</h3>
+                <div class="info-table">
+                    <table>
+                        <tr>
+                            <td><strong>Bastion VPC CIDR:</strong></td>
+                            <td>192.168.0.0/16</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Application VPC CIDR:</strong></td>
+                            <td>172.32.0.0/16</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Auto Scaling Group:</strong></td>
+                            <td>Min: 2, Max: 4 instances</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Instance Type:</strong></td>
+                            <td>t3.micro</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Availability Zones:</strong></td>
+                            <td>Multi-AZ deployment</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <section class="features">
+                <h3>Key Features</h3>
+                <ul>
+                    <li><strong>High Availability:</strong> Application servers deployed across multiple availability zones</li>
+                    <li><strong>Auto Scaling:</strong> Automatic scaling based on CPU utilization (scale up at 70%, scale down at 30%)</li>
+                    <li><strong>Load Balancing:</strong> Application Load Balancer distributes traffic across instances</li>
+                    <li><strong>Security:</strong> Multi-layered security with VPC isolation, security groups, and IAM roles</li>
+                    <li><strong>Monitoring:</strong> Comprehensive monitoring with CloudWatch and VPC Flow Logs</li>
+                    <li><strong>Infrastructure as Code:</strong> Entire infrastructure defined in Terraform for reproducibility</li>
+                    <li><strong>Automation:</strong> Fully automated deployment and validation scripts</li>
+                    <li><strong>Golden AMI:</strong> Pre-configured AMI with Apache, CloudWatch Agent, and SSM Agent</li>
+                </ul>
+            </section>
+
+            <section class="next-steps">
+                <h3>📚 Documentation</h3>
+                <p>For more information, refer to:</p>
+                <ul>
+                    <li><a href="https://github.com/your-username/DevOps-Project-02" target="_blank">GitHub Repository</a></li>
+                    <li><a href="https://github.com/your-username/DevOps-Project-02/blob/main/docs/ARCHITECTURE.md" target="_blank">Architecture Documentation</a></li>
+                    <li><a href="https://github.com/your-username/DevOps-Project-02/blob/main/docs/DEPLOYMENT_GUIDE.md" target="_blank">Deployment Guide</a></li>
+                    <li><a href="https://github.com/your-username/DevOps-Project-02/blob/main/docs/TROUBLESHOOTING.md" target="_blank">Troubleshooting Guide</a></li>
+                </ul>
+            </section>
+
+            <section class="status">
+                <h3>🟢 System Status</h3>
+                <div class="status-indicator healthy">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Application is running successfully</span>
+                </div>
+                <p class="status-time">Last updated: <span id="current-time"></span></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 DevOps Project 02. Infrastructure as Code with Terraform on AWS.</p>
+            <p>For questions or feedback, visit the <a href="https://github.com/your-username/DevOps-Project-02" target="_blank">GitHub repository</a></p>
+        </footer>
+    </div>
+
+    <script>
+        // Update current time
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('current-time').textContent = now.toLocaleString();
+        }
+        
+        updateTime();
+        setInterval(updateTime, 1000);
+        
+        // Log page load
+        console.log('DevOps Project 02 - Scalable VPC Architecture');
+        console.log('Application loaded successfully');
+    </script>
+</body>
+</html>
